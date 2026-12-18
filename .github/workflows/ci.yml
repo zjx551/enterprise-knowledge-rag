@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      # 评测门禁：完整流水线 Top1 必须 17/17 且不可答拒答 4/4，
+      # 否则 python -m rag eval 以非零码退出，CI 失败。
+      - name: Evaluation gate (Top1 17/17, refusal 4/4)
+        run: python -m rag eval
+      - name: Upload eval report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-report
+          path: |
+            results/eval_report.md
+            results/eval_results.json
