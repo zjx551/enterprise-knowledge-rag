@@ -1,0 +1,354 @@
+{
+  "question": "报销凭证丢了还能报销吗，要补什么说明？",
+  "rewrite": {
+    "enabled": true,
+    "expansions": {
+      "报销凭证": [
+        "发票"
+      ],
+      "丢了": [
+        "遗失"
+      ]
+    },
+    "expanded_query": "报销凭证丢了还能报销吗，要补什么说明？ 发票 遗失",
+    "sub_questions": [
+      "报销凭证丢了还能报销吗，要补什么说明？"
+    ]
+  },
+  "vector_topk": [
+    {
+      "chunk_id": "finance#03-发票要求与遗失处理",
+      "score": 0.154531
+    },
+    {
+      "chunk_id": "finance#04-借款与预付款",
+      "score": 0.112328
+    },
+    {
+      "chunk_id": "finance#06-报销到账时间",
+      "score": 0.089014
+    },
+    {
+      "chunk_id": "finance#01-差旅报销标准",
+      "score": 0.081704
+    },
+    {
+      "chunk_id": "finance#02-日常费用报销流程",
+      "score": 0.079209
+    },
+    {
+      "chunk_id": "after-sales#04-延保服务",
+      "score": 0.076981
+    },
+    {
+      "chunk_id": "it-support#05-软件安装与权限申请",
+      "score": 0.053361
+    },
+    {
+      "chunk_id": "finance#05-采购付款与供应商结算",
+      "score": 0.052824
+    },
+    {
+      "chunk_id": "attendance#06-婚假产假与陪产假",
+      "score": 0.049672
+    },
+    {
+      "chunk_id": "after-sales#06-投诉与升级处理",
+      "score": 0.035204
+    }
+  ],
+  "bm25_topk": [
+    {
+      "chunk_id": "finance#03-发票要求与遗失处理",
+      "score": 12.956514
+    },
+    {
+      "chunk_id": "finance#02-日常费用报销流程",
+      "score": 4.358156
+    },
+    {
+      "chunk_id": "finance#01-差旅报销标准",
+      "score": 4.162003
+    },
+    {
+      "chunk_id": "finance#05-采购付款与供应商结算",
+      "score": 2.874109
+    },
+    {
+      "chunk_id": "finance#06-报销到账时间",
+      "score": 2.730941
+    },
+    {
+      "chunk_id": "it-support#05-软件安装与权限申请",
+      "score": 2.121554
+    },
+    {
+      "chunk_id": "finance#04-借款与预付款",
+      "score": 1.960874
+    },
+    {
+      "chunk_id": "after-sales#01-保修期与保修范围",
+      "score": 1.478277
+    }
+  ],
+  "rrf_ranking": [
+    {
+      "chunk_id": "finance#03-发票要求与遗失处理",
+      "rrf_score": 0.032787
+    },
+    {
+      "chunk_id": "finance#02-日常费用报销流程",
+      "rrf_score": 0.031514
+    },
+    {
+      "chunk_id": "finance#01-差旅报销标准",
+      "rrf_score": 0.031498
+    },
+    {
+      "chunk_id": "finance#06-报销到账时间",
+      "rrf_score": 0.031258
+    },
+    {
+      "chunk_id": "finance#04-借款与预付款",
+      "rrf_score": 0.031054
+    },
+    {
+      "chunk_id": "finance#05-采购付款与供应商结算",
+      "rrf_score": 0.030331
+    },
+    {
+      "chunk_id": "it-support#05-软件安装与权限申请",
+      "rrf_score": 0.030077
+    },
+    {
+      "chunk_id": "after-sales#04-延保服务",
+      "rrf_score": 0.015152
+    },
+    {
+      "chunk_id": "after-sales#01-保修期与保修范围",
+      "rrf_score": 0.014706
+    },
+    {
+      "chunk_id": "attendance#06-婚假产假与陪产假",
+      "rrf_score": 0.014493
+    },
+    {
+      "chunk_id": "after-sales#06-投诉与升级处理",
+      "rrf_score": 0.014286
+    }
+  ],
+  "reranked": [
+    {
+      "chunk_id": "finance#03-发票要求与遗失处理",
+      "section_title": "发票要求与遗失处理",
+      "rrf_score": 0.032787,
+      "rerank_score": 0.435493,
+      "features": {
+        "rrf_norm": 1.0,
+        "coverage": 0.266667,
+        "title_match": 0.25,
+        "phrase_match": 0.190476,
+        "length_penalty": 0.72823
+      }
+    },
+    {
+      "chunk_id": "finance#01-差旅报销标准",
+      "section_title": "差旅报销标准",
+      "rrf_score": 0.031498,
+      "rerank_score": 0.353442,
+      "features": {
+        "rrf_norm": 0.960689,
+        "coverage": 0.133333,
+        "title_match": 0.2,
+        "phrase_match": 0.095238,
+        "length_penalty": 0.714338
+      }
+    },
+    {
+      "chunk_id": "finance#02-日常费用报销流程",
+      "section_title": "日常费用报销流程",
+      "rrf_score": 0.031514,
+      "rerank_score": 0.342422,
+      "features": {
+        "rrf_norm": 0.961166,
+        "coverage": 0.133333,
+        "title_match": 0.142857,
+        "phrase_match": 0.095238,
+        "length_penalty": 0.709035
+      }
+    },
+    {
+      "chunk_id": "finance#06-报销到账时间",
+      "section_title": "报销到账时间",
+      "rrf_score": 0.031258,
+      "rerank_score": 0.329095,
+      "features": {
+        "rrf_norm": 0.953358,
+        "coverage": 0.066667,
+        "title_match": 0.2,
+        "phrase_match": 0.095238,
+        "length_penalty": 0.690627
+      }
+    },
+    {
+      "chunk_id": "finance#05-采购付款与供应商结算",
+      "section_title": "采购付款与供应商结算",
+      "rrf_score": 0.030331,
+      "rerank_score": 0.303192,
+      "features": {
+        "rrf_norm": 0.925092,
+        "coverage": 0.133333,
+        "title_match": 0.0,
+        "phrase_match": 0.095238,
+        "length_penalty": 0.705757
+      }
+    },
+    {
+      "chunk_id": "finance#04-借款与预付款",
+      "section_title": "借款与预付款",
+      "rrf_score": 0.031054,
+      "rerank_score": 0.286424,
+      "features": {
+        "rrf_norm": 0.947159,
+        "coverage": 0.066667,
+        "title_match": 0.0,
+        "phrase_match": 0.095238,
+        "length_penalty": 0.706858
+      }
+    },
+    {
+      "chunk_id": "it-support#05-软件安装与权限申请",
+      "section_title": "软件安装与权限申请",
+      "rrf_score": 0.030077,
+      "rerank_score": 0.276652,
+      "features": {
+        "rrf_norm": 0.917345,
+        "coverage": 0.066667,
+        "title_match": 0.0,
+        "phrase_match": 0.095238,
+        "length_penalty": 0.723421
+      }
+    },
+    {
+      "chunk_id": "after-sales#01-保修期与保修范围",
+      "section_title": "保修期与保修范围",
+      "rrf_score": 0.014706,
+      "rerank_score": 0.136358,
+      "features": {
+        "rrf_norm": 0.448529,
+        "coverage": 0.066667,
+        "title_match": 0.0,
+        "phrase_match": 0.095238,
+        "length_penalty": 0.716406
+      }
+    },
+    {
+      "chunk_id": "after-sales#04-延保服务",
+      "section_title": "延保服务",
+      "rrf_score": 0.015152,
+      "rerank_score": 0.103239,
+      "features": {
+        "rrf_norm": 0.462121,
+        "coverage": 0.0,
+        "title_match": 0.0,
+        "phrase_match": 0.0,
+        "length_penalty": 0.707951
+      }
+    },
+    {
+      "chunk_id": "attendance#06-婚假产假与陪产假",
+      "section_title": "婚假产假与陪产假",
+      "rrf_score": 0.014493,
+      "rerank_score": 0.096788,
+      "features": {
+        "rrf_norm": 0.442029,
+        "coverage": 0.0,
+        "title_match": 0.0,
+        "phrase_match": 0.0,
+        "length_penalty": 0.716406
+      }
+    },
+    {
+      "chunk_id": "after-sales#06-投诉与升级处理",
+      "section_title": "投诉与升级处理",
+      "rrf_score": 0.014286,
+      "rerank_score": 0.095426,
+      "features": {
+        "rrf_norm": 0.435714,
+        "coverage": 0.0,
+        "title_match": 0.0,
+        "phrase_match": 0.0,
+        "length_penalty": 0.705757
+      }
+    }
+  ],
+  "compressed_context": [
+    {
+      "text": "报销须提供增值税发票，发票抬头须为公司全称，税号填写正确，发票内容应与实际消费一致。",
+      "chunk_id": "finance#03-发票要求与遗失处理",
+      "score": 0.707858
+    },
+    {
+      "text": "发票遗失的，须提供付款记录、订单截图和情况说明，经直属主管签字确认后可按发票金额的 80% 报销，同一人每年遗失处理不超过 2 次。",
+      "chunk_id": "finance#03-发票要求与遗失处理",
+      "score": 0.949242
+    },
+    {
+      "text": "连号发票、涂改发票和过期发票财务不予受理。",
+      "chunk_id": "finance#03-发票要求与遗失处理",
+      "score": 0.5
+    },
+    {
+      "text": "电子发票须上传原始 PDF 文件，不得重复报销。",
+      "chunk_id": "finance#03-发票要求与遗失处理",
+      "score": 0.77497
+    },
+    {
+      "text": "员工出差住宿费上限为每晚 600 元，一线城市会议期间经部门负责人批准可上浮至每晚 800 元。",
+      "chunk_id": "finance#01-差旅报销标准",
+      "score": 0.25
+    },
+    {
+      "text": "市内交通凭票据实报销，单日打车费用超过 200 元须注明事由。",
+      "chunk_id": "finance#01-差旅报销标准",
+      "score": 0.491942
+    },
+    {
+      "text": "出差餐补为每天 100 元，无需提供餐饮发票，随差旅报销单一并申报。",
+      "chunk_id": "finance#01-差旅报销标准",
+      "score": 0.481021
+    },
+    {
+      "text": "飞机经济舱和高铁二等座为标准舱位，升级舱位差价自理。",
+      "chunk_id": "finance#01-差旅报销标准",
+      "score": 0.25
+    },
+    {
+      "text": "日常费用应在发生后 30 天内在财务系统提交报销单，逾期超过 60 天的报销单财务有权退回。",
+      "chunk_id": "finance#02-日常费用报销流程",
+      "score": 0.365282
+    },
+    {
+      "text": "报销单须填写费用类别、金额和事由，并上传发票影像。",
+      "chunk_id": "finance#02-日常费用报销流程",
+      "score": 0.436081
+    },
+    {
+      "text": "金额 5000 元以下的由直属主管审批，5000 元及以上的还需部门负责人和财务复核。",
+      "chunk_id": "finance#02-日常费用报销流程",
+      "score": 0.166667
+    },
+    {
+      "text": "审批被退回的报销单，补充材料后重新提交。",
+      "chunk_id": "finance#02-日常费用报销流程",
+      "score": 0.467881
+    }
+  ],
+  "confidence": 0.435493,
+  "threshold": 0.37,
+  "refused": false,
+  "answer": "报销须提供增值税发票，发票抬头须为公司全称，税号填写正确，发票内容应与实际消费一致。[finance#03-发票要求与遗失处理]发票遗失的，须提供付款记录、订单截图和情况说明，经直属主管签字确认后可按发票金额的 80% 报销，同一人每年遗失处理不超过 2 次。[finance#03-发票要求与遗失处理]电子发票须上传原始 PDF 文件，不得重复报销。[finance#03-发票要求与遗失处理]",
+  "citations": [
+    "finance#03-发票要求与遗失处理"
+  ]
+}

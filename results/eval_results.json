@@ -1,0 +1,1146 @@
+{
+  "configs": {
+    "full（完整流水线）": {
+      "answerable": 17,
+      "unanswerable": 4,
+      "top1": 17,
+      "top3": 17,
+      "recall_at_5": 17,
+      "top1_rate": 1.0,
+      "top3_rate": 1.0,
+      "recall_at_5_rate": 1.0,
+      "refusal_correct": 4,
+      "refusal_rate": 1.0,
+      "citation_coverage": 1.0,
+      "keyword_containment": 1.0,
+      "keyword_hits": 17,
+      "details": [
+        {
+          "id": "q01",
+          "question": "入职满三年每年有多少天带薪休假？",
+          "answerable": true,
+          "gold_chunk": "attendance#02-年假",
+          "top1_chunk": "attendance#02-年假",
+          "confidence": 0.64,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q02",
+          "question": "生病请假连续三天需要提供什么证明，工资怎么发？",
+          "answerable": true,
+          "gold_chunk": "attendance#03-病假",
+          "top1_chunk": "attendance#03-病假",
+          "confidence": 0.6071,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q03",
+          "question": "周末加班后的调休要在多久内休完？",
+          "answerable": true,
+          "gold_chunk": "attendance#04-加班与调休",
+          "top1_chunk": "attendance#04-加班与调休",
+          "confidence": 0.5926,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q04",
+          "question": "居家办公每周最多几天，需要提前申请吗？",
+          "answerable": true,
+          "gold_chunk": "attendance#05-远程办公",
+          "top1_chunk": "attendance#05-远程办公",
+          "confidence": 0.6676,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q05",
+          "question": "早上迟到 15 分钟以内算考勤异常吗？",
+          "answerable": true,
+          "gold_chunk": "attendance#01-工作时间与打卡",
+          "top1_chunk": "attendance#01-工作时间与打卡",
+          "confidence": 0.5749,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q06",
+          "question": "登录凭证忘了怎么重置，还需要多因素认证吗？",
+          "answerable": true,
+          "gold_chunk": "it-support#02-密码重置与多因素认证",
+          "top1_chunk": "it-support#02-密码重置与多因素认证",
+          "confidence": 0.607,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q07",
+          "question": "笔记本用了三年可以申请更换新设备吗？",
+          "answerable": true,
+          "gold_chunk": "it-support#03-笔记本设备申领与更换",
+          "top1_chunk": "it-support#03-笔记本设备申领与更换",
+          "confidence": 0.6054,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q08",
+          "question": "在外地怎么通过 VPN 访问公司内网系统？",
+          "answerable": true,
+          "gold_chunk": "it-support#04-VPN与内网访问",
+          "top1_chunk": "it-support#04-VPN与内网访问",
+          "confidence": 0.5848,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q09",
+          "question": "安装付费软件和申请系统权限分别走什么流程？",
+          "answerable": true,
+          "gold_chunk": "it-support#05-软件安装与权限申请",
+          "top1_chunk": "it-support#05-软件安装与权限申请",
+          "confidence": 0.5791,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q10",
+          "question": "出差住酒店每晚的住宿费上限是多少？",
+          "answerable": true,
+          "gold_chunk": "finance#01-差旅报销标准",
+          "top1_chunk": "finance#01-差旅报销标准",
+          "confidence": 0.5326,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q11",
+          "question": "日常费用报销要在发生后多久内提交审批？",
+          "answerable": true,
+          "gold_chunk": "finance#02-日常费用报销流程",
+          "top1_chunk": "finance#02-日常费用报销流程",
+          "confidence": 0.6762,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q12",
+          "question": "报销凭证丢了还能报销吗，要补什么说明？",
+          "answerable": true,
+          "gold_chunk": "finance#03-发票要求与遗失处理",
+          "top1_chunk": "finance#03-发票要求与遗失处理",
+          "confidence": 0.4355,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q13",
+          "question": "报销审批全部通过后一般什么时候打款到账？",
+          "answerable": true,
+          "gold_chunk": "finance#06-报销到账时间",
+          "top1_chunk": "finance#06-报销到账时间",
+          "confidence": 0.6341,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q14",
+          "question": "产品质保期是几年，电池也在保修范围内吗？",
+          "answerable": true,
+          "gold_chunk": "after-sales#01-保修期与保修范围",
+          "top1_chunk": "after-sales#01-保修期与保修范围",
+          "confidence": 0.5673,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q15",
+          "question": "买回去不满意，签收后几天内可以退货或换货？",
+          "answerable": true,
+          "gold_chunk": "after-sales#02-退换货政策",
+          "top1_chunk": "after-sales#02-退换货政策",
+          "confidence": 0.5269,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q16",
+          "question": "设备坏了寄修流程是什么，多久能修好寄回？",
+          "answerable": true,
+          "gold_chunk": "after-sales#03-维修流程与寄修",
+          "top1_chunk": "after-sales#03-维修流程与寄修",
+          "confidence": 0.5709,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q17",
+          "question": "延保服务可以把保修延长多久，什么时候能买？",
+          "answerable": true,
+          "gold_chunk": "after-sales#04-延保服务",
+          "top1_chunk": "after-sales#04-延保服务",
+          "confidence": 0.6503,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "u01",
+          "question": "员工持股计划的锁定期是几年，行权价格怎么定？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "finance#06-报销到账时间",
+          "confidence": 0.3011,
+          "refused": true,
+          "refusal_correct": true
+        },
+        {
+          "id": "u02",
+          "question": "公司食堂周五的菜单是什么，素食窗口在哪里？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "attendance#01-工作时间与打卡",
+          "confidence": 0.3005,
+          "refused": true,
+          "refusal_correct": true
+        },
+        {
+          "id": "u03",
+          "question": "办公室可以带宠物狗上班吗，需要办什么手续？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "it-support#01-账号开通与回收",
+          "confidence": 0.3049,
+          "refused": true,
+          "refusal_correct": true
+        },
+        {
+          "id": "u04",
+          "question": "发明专利的奖金金额是多少，发明人分成比例呢？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "finance#06-报销到账时间",
+          "confidence": 0.3023,
+          "refused": true,
+          "refusal_correct": true
+        }
+      ]
+    },
+    "no_rewrite（关改写）": {
+      "answerable": 17,
+      "unanswerable": 4,
+      "top1": 16,
+      "top3": 16,
+      "recall_at_5": 17,
+      "top1_rate": 0.9411764705882353,
+      "top3_rate": 0.9411764705882353,
+      "recall_at_5_rate": 1.0,
+      "refusal_correct": 4,
+      "refusal_rate": 1.0,
+      "citation_coverage": 1.0,
+      "keyword_containment": 0.9411764705882353,
+      "keyword_hits": 16,
+      "details": [
+        {
+          "id": "q01",
+          "question": "入职满三年每年有多少天带薪休假？",
+          "answerable": true,
+          "gold_chunk": "attendance#02-年假",
+          "top1_chunk": "attendance#02-年假",
+          "confidence": 0.4282,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q02",
+          "question": "生病请假连续三天需要提供什么证明，工资怎么发？",
+          "answerable": true,
+          "gold_chunk": "attendance#03-病假",
+          "top1_chunk": "attendance#03-病假",
+          "confidence": 0.3948,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q03",
+          "question": "周末加班后的调休要在多久内休完？",
+          "answerable": true,
+          "gold_chunk": "attendance#04-加班与调休",
+          "top1_chunk": "attendance#04-加班与调休",
+          "confidence": 0.5926,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q04",
+          "question": "居家办公每周最多几天，需要提前申请吗？",
+          "answerable": true,
+          "gold_chunk": "attendance#05-远程办公",
+          "top1_chunk": "attendance#05-远程办公",
+          "confidence": 0.516,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q05",
+          "question": "早上迟到 15 分钟以内算考勤异常吗？",
+          "answerable": true,
+          "gold_chunk": "attendance#01-工作时间与打卡",
+          "top1_chunk": "attendance#01-工作时间与打卡",
+          "confidence": 0.5749,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q06",
+          "question": "登录凭证忘了怎么重置，还需要多因素认证吗？",
+          "answerable": true,
+          "gold_chunk": "it-support#02-密码重置与多因素认证",
+          "top1_chunk": "it-support#02-密码重置与多因素认证",
+          "confidence": 0.5768,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q07",
+          "question": "笔记本用了三年可以申请更换新设备吗？",
+          "answerable": true,
+          "gold_chunk": "it-support#03-笔记本设备申领与更换",
+          "top1_chunk": "it-support#03-笔记本设备申领与更换",
+          "confidence": 0.6017,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q08",
+          "question": "在外地怎么通过 VPN 访问公司内网系统？",
+          "answerable": true,
+          "gold_chunk": "it-support#04-VPN与内网访问",
+          "top1_chunk": "it-support#04-VPN与内网访问",
+          "confidence": 0.5848,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q09",
+          "question": "安装付费软件和申请系统权限分别走什么流程？",
+          "answerable": true,
+          "gold_chunk": "it-support#05-软件安装与权限申请",
+          "top1_chunk": "it-support#05-软件安装与权限申请",
+          "confidence": 0.5791,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q10",
+          "question": "出差住酒店每晚的住宿费上限是多少？",
+          "answerable": true,
+          "gold_chunk": "finance#01-差旅报销标准",
+          "top1_chunk": "finance#01-差旅报销标准",
+          "confidence": 0.4862,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q11",
+          "question": "日常费用报销要在发生后多久内提交审批？",
+          "answerable": true,
+          "gold_chunk": "finance#02-日常费用报销流程",
+          "top1_chunk": "finance#02-日常费用报销流程",
+          "confidence": 0.6762,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q12",
+          "question": "报销凭证丢了还能报销吗，要补什么说明？",
+          "answerable": true,
+          "gold_chunk": "finance#03-发票要求与遗失处理",
+          "top1_chunk": "finance#06-报销到账时间",
+          "confidence": 0.35,
+          "refused": true,
+          "top1_correct": false
+        },
+        {
+          "id": "q13",
+          "question": "报销审批全部通过后一般什么时候打款到账？",
+          "answerable": true,
+          "gold_chunk": "finance#06-报销到账时间",
+          "top1_chunk": "finance#06-报销到账时间",
+          "confidence": 0.6341,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q14",
+          "question": "产品质保期是几年，电池也在保修范围内吗？",
+          "answerable": true,
+          "gold_chunk": "after-sales#01-保修期与保修范围",
+          "top1_chunk": "after-sales#01-保修期与保修范围",
+          "confidence": 0.5673,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q15",
+          "question": "买回去不满意，签收后几天内可以退货或换货？",
+          "answerable": true,
+          "gold_chunk": "after-sales#02-退换货政策",
+          "top1_chunk": "after-sales#02-退换货政策",
+          "confidence": 0.4698,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q16",
+          "question": "设备坏了寄修流程是什么，多久能修好寄回？",
+          "answerable": true,
+          "gold_chunk": "after-sales#03-维修流程与寄修",
+          "top1_chunk": "after-sales#03-维修流程与寄修",
+          "confidence": 0.514,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q17",
+          "question": "延保服务可以把保修延长多久，什么时候能买？",
+          "answerable": true,
+          "gold_chunk": "after-sales#04-延保服务",
+          "top1_chunk": "after-sales#04-延保服务",
+          "confidence": 0.6656,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "u01",
+          "question": "员工持股计划的锁定期是几年，行权价格怎么定？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "finance#06-报销到账时间",
+          "confidence": 0.3011,
+          "refused": true,
+          "refusal_correct": true
+        },
+        {
+          "id": "u02",
+          "question": "公司食堂周五的菜单是什么，素食窗口在哪里？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "attendance#01-工作时间与打卡",
+          "confidence": 0.3005,
+          "refused": true,
+          "refusal_correct": true
+        },
+        {
+          "id": "u03",
+          "question": "办公室可以带宠物狗上班吗，需要办什么手续？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "it-support#01-账号开通与回收",
+          "confidence": 0.3049,
+          "refused": true,
+          "refusal_correct": true
+        },
+        {
+          "id": "u04",
+          "question": "发明专利的奖金金额是多少，发明人分成比例呢？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "finance#06-报销到账时间",
+          "confidence": 0.3023,
+          "refused": true,
+          "refusal_correct": true
+        }
+      ]
+    },
+    "bm25_only（仅 BM25）": {
+      "answerable": 17,
+      "unanswerable": 4,
+      "top1": 17,
+      "top3": 17,
+      "recall_at_5": 17,
+      "top1_rate": 1.0,
+      "top3_rate": 1.0,
+      "recall_at_5_rate": 1.0,
+      "refusal_correct": 3,
+      "refusal_rate": 0.75,
+      "citation_coverage": 1.0,
+      "keyword_containment": 1.0,
+      "keyword_hits": 17,
+      "details": [
+        {
+          "id": "q01",
+          "question": "入职满三年每年有多少天带薪休假？",
+          "answerable": true,
+          "gold_chunk": "attendance#02-年假",
+          "top1_chunk": "attendance#02-年假",
+          "confidence": 0.64,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q02",
+          "question": "生病请假连续三天需要提供什么证明，工资怎么发？",
+          "answerable": true,
+          "gold_chunk": "attendance#03-病假",
+          "top1_chunk": "attendance#03-病假",
+          "confidence": 0.6071,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q03",
+          "question": "周末加班后的调休要在多久内休完？",
+          "answerable": true,
+          "gold_chunk": "attendance#04-加班与调休",
+          "top1_chunk": "attendance#04-加班与调休",
+          "confidence": 0.5926,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q04",
+          "question": "居家办公每周最多几天，需要提前申请吗？",
+          "answerable": true,
+          "gold_chunk": "attendance#05-远程办公",
+          "top1_chunk": "attendance#05-远程办公",
+          "confidence": 0.6676,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q05",
+          "question": "早上迟到 15 分钟以内算考勤异常吗？",
+          "answerable": true,
+          "gold_chunk": "attendance#01-工作时间与打卡",
+          "top1_chunk": "attendance#01-工作时间与打卡",
+          "confidence": 0.5749,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q06",
+          "question": "登录凭证忘了怎么重置，还需要多因素认证吗？",
+          "answerable": true,
+          "gold_chunk": "it-support#02-密码重置与多因素认证",
+          "top1_chunk": "it-support#02-密码重置与多因素认证",
+          "confidence": 0.607,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q07",
+          "question": "笔记本用了三年可以申请更换新设备吗？",
+          "answerable": true,
+          "gold_chunk": "it-support#03-笔记本设备申领与更换",
+          "top1_chunk": "it-support#03-笔记本设备申领与更换",
+          "confidence": 0.6054,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q08",
+          "question": "在外地怎么通过 VPN 访问公司内网系统？",
+          "answerable": true,
+          "gold_chunk": "it-support#04-VPN与内网访问",
+          "top1_chunk": "it-support#04-VPN与内网访问",
+          "confidence": 0.5848,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q09",
+          "question": "安装付费软件和申请系统权限分别走什么流程？",
+          "answerable": true,
+          "gold_chunk": "it-support#05-软件安装与权限申请",
+          "top1_chunk": "it-support#05-软件安装与权限申请",
+          "confidence": 0.5791,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q10",
+          "question": "出差住酒店每晚的住宿费上限是多少？",
+          "answerable": true,
+          "gold_chunk": "finance#01-差旅报销标准",
+          "top1_chunk": "finance#01-差旅报销标准",
+          "confidence": 0.5326,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q11",
+          "question": "日常费用报销要在发生后多久内提交审批？",
+          "answerable": true,
+          "gold_chunk": "finance#02-日常费用报销流程",
+          "top1_chunk": "finance#02-日常费用报销流程",
+          "confidence": 0.6762,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q12",
+          "question": "报销凭证丢了还能报销吗，要补什么说明？",
+          "answerable": true,
+          "gold_chunk": "finance#03-发票要求与遗失处理",
+          "top1_chunk": "finance#03-发票要求与遗失处理",
+          "confidence": 0.4355,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q13",
+          "question": "报销审批全部通过后一般什么时候打款到账？",
+          "answerable": true,
+          "gold_chunk": "finance#06-报销到账时间",
+          "top1_chunk": "finance#06-报销到账时间",
+          "confidence": 0.6341,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q14",
+          "question": "产品质保期是几年，电池也在保修范围内吗？",
+          "answerable": true,
+          "gold_chunk": "after-sales#01-保修期与保修范围",
+          "top1_chunk": "after-sales#01-保修期与保修范围",
+          "confidence": 0.5673,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q15",
+          "question": "买回去不满意，签收后几天内可以退货或换货？",
+          "answerable": true,
+          "gold_chunk": "after-sales#02-退换货政策",
+          "top1_chunk": "after-sales#02-退换货政策",
+          "confidence": 0.5269,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q16",
+          "question": "设备坏了寄修流程是什么，多久能修好寄回？",
+          "answerable": true,
+          "gold_chunk": "after-sales#03-维修流程与寄修",
+          "top1_chunk": "after-sales#03-维修流程与寄修",
+          "confidence": 0.5709,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q17",
+          "question": "延保服务可以把保修延长多久，什么时候能买？",
+          "answerable": true,
+          "gold_chunk": "after-sales#04-延保服务",
+          "top1_chunk": "after-sales#04-延保服务",
+          "confidence": 0.6503,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "u01",
+          "question": "员工持股计划的锁定期是几年，行权价格怎么定？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "it-support#02-密码重置与多因素认证",
+          "confidence": 0.2985,
+          "refused": true,
+          "refusal_correct": true
+        },
+        {
+          "id": "u02",
+          "question": "公司食堂周五的菜单是什么，素食窗口在哪里？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "finance#06-报销到账时间",
+          "confidence": 0.3031,
+          "refused": true,
+          "refusal_correct": true
+        },
+        {
+          "id": "u03",
+          "question": "办公室可以带宠物狗上班吗，需要办什么手续？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "attendance#05-远程办公",
+          "confidence": 0.3715,
+          "refused": false,
+          "refusal_correct": false
+        },
+        {
+          "id": "u04",
+          "question": "发明专利的奖金金额是多少，发明人分成比例呢？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "finance#05-采购付款与供应商结算",
+          "confidence": 0.3235,
+          "refused": true,
+          "refusal_correct": true
+        }
+      ]
+    },
+    "vector_only（仅向量）": {
+      "answerable": 17,
+      "unanswerable": 4,
+      "top1": 17,
+      "top3": 17,
+      "recall_at_5": 17,
+      "top1_rate": 1.0,
+      "top3_rate": 1.0,
+      "recall_at_5_rate": 1.0,
+      "refusal_correct": 4,
+      "refusal_rate": 1.0,
+      "citation_coverage": 1.0,
+      "keyword_containment": 1.0,
+      "keyword_hits": 17,
+      "details": [
+        {
+          "id": "q01",
+          "question": "入职满三年每年有多少天带薪休假？",
+          "answerable": true,
+          "gold_chunk": "attendance#02-年假",
+          "top1_chunk": "attendance#02-年假",
+          "confidence": 0.64,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q02",
+          "question": "生病请假连续三天需要提供什么证明，工资怎么发？",
+          "answerable": true,
+          "gold_chunk": "attendance#03-病假",
+          "top1_chunk": "attendance#03-病假",
+          "confidence": 0.6022,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q03",
+          "question": "周末加班后的调休要在多久内休完？",
+          "answerable": true,
+          "gold_chunk": "attendance#04-加班与调休",
+          "top1_chunk": "attendance#04-加班与调休",
+          "confidence": 0.5926,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q04",
+          "question": "居家办公每周最多几天，需要提前申请吗？",
+          "answerable": true,
+          "gold_chunk": "attendance#05-远程办公",
+          "top1_chunk": "attendance#05-远程办公",
+          "confidence": 0.6676,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q05",
+          "question": "早上迟到 15 分钟以内算考勤异常吗？",
+          "answerable": true,
+          "gold_chunk": "attendance#01-工作时间与打卡",
+          "top1_chunk": "attendance#01-工作时间与打卡",
+          "confidence": 0.5749,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q06",
+          "question": "登录凭证忘了怎么重置，还需要多因素认证吗？",
+          "answerable": true,
+          "gold_chunk": "it-support#02-密码重置与多因素认证",
+          "top1_chunk": "it-support#02-密码重置与多因素认证",
+          "confidence": 0.607,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q07",
+          "question": "笔记本用了三年可以申请更换新设备吗？",
+          "answerable": true,
+          "gold_chunk": "it-support#03-笔记本设备申领与更换",
+          "top1_chunk": "it-support#03-笔记本设备申领与更换",
+          "confidence": 0.6054,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q08",
+          "question": "在外地怎么通过 VPN 访问公司内网系统？",
+          "answerable": true,
+          "gold_chunk": "it-support#04-VPN与内网访问",
+          "top1_chunk": "it-support#04-VPN与内网访问",
+          "confidence": 0.5848,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q09",
+          "question": "安装付费软件和申请系统权限分别走什么流程？",
+          "answerable": true,
+          "gold_chunk": "it-support#05-软件安装与权限申请",
+          "top1_chunk": "it-support#05-软件安装与权限申请",
+          "confidence": 0.5791,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q10",
+          "question": "出差住酒店每晚的住宿费上限是多少？",
+          "answerable": true,
+          "gold_chunk": "finance#01-差旅报销标准",
+          "top1_chunk": "finance#01-差旅报销标准",
+          "confidence": 0.5326,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q11",
+          "question": "日常费用报销要在发生后多久内提交审批？",
+          "answerable": true,
+          "gold_chunk": "finance#02-日常费用报销流程",
+          "top1_chunk": "finance#02-日常费用报销流程",
+          "confidence": 0.6762,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q12",
+          "question": "报销凭证丢了还能报销吗，要补什么说明？",
+          "answerable": true,
+          "gold_chunk": "finance#03-发票要求与遗失处理",
+          "top1_chunk": "finance#03-发票要求与遗失处理",
+          "confidence": 0.4355,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q13",
+          "question": "报销审批全部通过后一般什么时候打款到账？",
+          "answerable": true,
+          "gold_chunk": "finance#06-报销到账时间",
+          "top1_chunk": "finance#06-报销到账时间",
+          "confidence": 0.6341,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q14",
+          "question": "产品质保期是几年，电池也在保修范围内吗？",
+          "answerable": true,
+          "gold_chunk": "after-sales#01-保修期与保修范围",
+          "top1_chunk": "after-sales#01-保修期与保修范围",
+          "confidence": 0.5673,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q15",
+          "question": "买回去不满意，签收后几天内可以退货或换货？",
+          "answerable": true,
+          "gold_chunk": "after-sales#02-退换货政策",
+          "top1_chunk": "after-sales#02-退换货政策",
+          "confidence": 0.5269,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q16",
+          "question": "设备坏了寄修流程是什么，多久能修好寄回？",
+          "answerable": true,
+          "gold_chunk": "after-sales#03-维修流程与寄修",
+          "top1_chunk": "after-sales#03-维修流程与寄修",
+          "confidence": 0.5709,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q17",
+          "question": "延保服务可以把保修延长多久，什么时候能买？",
+          "answerable": true,
+          "gold_chunk": "after-sales#04-延保服务",
+          "top1_chunk": "after-sales#04-延保服务",
+          "confidence": 0.6503,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "u01",
+          "question": "员工持股计划的锁定期是几年，行权价格怎么定？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "finance#06-报销到账时间",
+          "confidence": 0.3011,
+          "refused": true,
+          "refusal_correct": true
+        },
+        {
+          "id": "u02",
+          "question": "公司食堂周五的菜单是什么，素食窗口在哪里？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "attendance#01-工作时间与打卡",
+          "confidence": 0.2864,
+          "refused": true,
+          "refusal_correct": true
+        },
+        {
+          "id": "u03",
+          "question": "办公室可以带宠物狗上班吗，需要办什么手续？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "it-support#01-账号开通与回收",
+          "confidence": 0.2908,
+          "refused": true,
+          "refusal_correct": true
+        },
+        {
+          "id": "u04",
+          "question": "发明专利的奖金金额是多少，发明人分成比例呢？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "finance#06-报销到账时间",
+          "confidence": 0.2975,
+          "refused": true,
+          "refusal_correct": true
+        }
+      ]
+    },
+    "no_rerank（关重排）": {
+      "answerable": 17,
+      "unanswerable": 4,
+      "top1": 17,
+      "top3": 17,
+      "recall_at_5": 17,
+      "top1_rate": 1.0,
+      "top3_rate": 1.0,
+      "recall_at_5_rate": 1.0,
+      "refusal_correct": 4,
+      "refusal_rate": 1.0,
+      "citation_coverage": 1.0,
+      "keyword_containment": 1.0,
+      "keyword_hits": 17,
+      "details": [
+        {
+          "id": "q01",
+          "question": "入职满三年每年有多少天带薪休假？",
+          "answerable": true,
+          "gold_chunk": "attendance#02-年假",
+          "top1_chunk": "attendance#02-年假",
+          "confidence": 0.64,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q02",
+          "question": "生病请假连续三天需要提供什么证明，工资怎么发？",
+          "answerable": true,
+          "gold_chunk": "attendance#03-病假",
+          "top1_chunk": "attendance#03-病假",
+          "confidence": 0.6071,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q03",
+          "question": "周末加班后的调休要在多久内休完？",
+          "answerable": true,
+          "gold_chunk": "attendance#04-加班与调休",
+          "top1_chunk": "attendance#04-加班与调休",
+          "confidence": 0.5926,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q04",
+          "question": "居家办公每周最多几天，需要提前申请吗？",
+          "answerable": true,
+          "gold_chunk": "attendance#05-远程办公",
+          "top1_chunk": "attendance#05-远程办公",
+          "confidence": 0.6676,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q05",
+          "question": "早上迟到 15 分钟以内算考勤异常吗？",
+          "answerable": true,
+          "gold_chunk": "attendance#01-工作时间与打卡",
+          "top1_chunk": "attendance#01-工作时间与打卡",
+          "confidence": 0.5749,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q06",
+          "question": "登录凭证忘了怎么重置，还需要多因素认证吗？",
+          "answerable": true,
+          "gold_chunk": "it-support#02-密码重置与多因素认证",
+          "top1_chunk": "it-support#02-密码重置与多因素认证",
+          "confidence": 0.607,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q07",
+          "question": "笔记本用了三年可以申请更换新设备吗？",
+          "answerable": true,
+          "gold_chunk": "it-support#03-笔记本设备申领与更换",
+          "top1_chunk": "it-support#03-笔记本设备申领与更换",
+          "confidence": 0.6054,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q08",
+          "question": "在外地怎么通过 VPN 访问公司内网系统？",
+          "answerable": true,
+          "gold_chunk": "it-support#04-VPN与内网访问",
+          "top1_chunk": "it-support#04-VPN与内网访问",
+          "confidence": 0.5848,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q09",
+          "question": "安装付费软件和申请系统权限分别走什么流程？",
+          "answerable": true,
+          "gold_chunk": "it-support#05-软件安装与权限申请",
+          "top1_chunk": "it-support#05-软件安装与权限申请",
+          "confidence": 0.5791,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q10",
+          "question": "出差住酒店每晚的住宿费上限是多少？",
+          "answerable": true,
+          "gold_chunk": "finance#01-差旅报销标准",
+          "top1_chunk": "finance#01-差旅报销标准",
+          "confidence": 0.5326,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q11",
+          "question": "日常费用报销要在发生后多久内提交审批？",
+          "answerable": true,
+          "gold_chunk": "finance#02-日常费用报销流程",
+          "top1_chunk": "finance#02-日常费用报销流程",
+          "confidence": 0.6762,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q12",
+          "question": "报销凭证丢了还能报销吗，要补什么说明？",
+          "answerable": true,
+          "gold_chunk": "finance#03-发票要求与遗失处理",
+          "top1_chunk": "finance#03-发票要求与遗失处理",
+          "confidence": 0.4355,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q13",
+          "question": "报销审批全部通过后一般什么时候打款到账？",
+          "answerable": true,
+          "gold_chunk": "finance#06-报销到账时间",
+          "top1_chunk": "finance#06-报销到账时间",
+          "confidence": 0.6341,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q14",
+          "question": "产品质保期是几年，电池也在保修范围内吗？",
+          "answerable": true,
+          "gold_chunk": "after-sales#01-保修期与保修范围",
+          "top1_chunk": "after-sales#01-保修期与保修范围",
+          "confidence": 0.5673,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q15",
+          "question": "买回去不满意，签收后几天内可以退货或换货？",
+          "answerable": true,
+          "gold_chunk": "after-sales#02-退换货政策",
+          "top1_chunk": "after-sales#02-退换货政策",
+          "confidence": 0.5269,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q16",
+          "question": "设备坏了寄修流程是什么，多久能修好寄回？",
+          "answerable": true,
+          "gold_chunk": "after-sales#03-维修流程与寄修",
+          "top1_chunk": "after-sales#03-维修流程与寄修",
+          "confidence": 0.5709,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "q17",
+          "question": "延保服务可以把保修延长多久，什么时候能买？",
+          "answerable": true,
+          "gold_chunk": "after-sales#04-延保服务",
+          "top1_chunk": "after-sales#04-延保服务",
+          "confidence": 0.6503,
+          "refused": false,
+          "top1_correct": true
+        },
+        {
+          "id": "u01",
+          "question": "员工持股计划的锁定期是几年，行权价格怎么定？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "finance#06-报销到账时间",
+          "confidence": 0.3011,
+          "refused": true,
+          "refusal_correct": true
+        },
+        {
+          "id": "u02",
+          "question": "公司食堂周五的菜单是什么，素食窗口在哪里？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "attendance#01-工作时间与打卡",
+          "confidence": 0.3005,
+          "refused": true,
+          "refusal_correct": true
+        },
+        {
+          "id": "u03",
+          "question": "办公室可以带宠物狗上班吗，需要办什么手续？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "it-support#01-账号开通与回收",
+          "confidence": 0.3049,
+          "refused": true,
+          "refusal_correct": true
+        },
+        {
+          "id": "u04",
+          "question": "发明专利的奖金金额是多少，发明人分成比例呢？",
+          "answerable": false,
+          "gold_chunk": null,
+          "top1_chunk": "finance#06-报销到账时间",
+          "confidence": 0.3023,
+          "refused": true,
+          "refusal_correct": true
+        }
+      ]
+    }
+  },
+  "confidence_distribution": {
+    "answerable_min": 0.4355,
+    "answerable_max": 0.6762,
+    "unanswerable_min": 0.3005,
+    "unanswerable_max": 0.3049,
+    "threshold": 0.37
+  }
+}
